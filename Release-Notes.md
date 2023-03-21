@@ -1,5 +1,9 @@
 This page contains the full release history for OPie Masque from initial release to present.
 
+# Version 10.0.7.0
+
+* Updated for Retail 10.0.7
+
 # Version 10.0.5.0
 
 * Updated for Retail 10.0.5
