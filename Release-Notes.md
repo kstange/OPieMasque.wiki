@@ -1,5 +1,10 @@
 This page contains the full release history for OPie Masque from initial release to present.
 
+# Version 10.1.0.0
+
+* Updated for Retail 10.1.0
+* Disabled OPie options for cooldown numbers in Classic Era
+
 # Version 10.0.7.0
 
 * Updated for Retail 10.0.7
