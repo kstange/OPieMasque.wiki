@@ -1,5 +1,9 @@
 This page contains the full release history for OPie Masque from initial release to present.
 
+# Version 10.1.7.2
+
+* Updated for Wrath Classic 3.4.3
+
 # Version 10.1.7.1
 
 * Added Profession Quality Icon support
