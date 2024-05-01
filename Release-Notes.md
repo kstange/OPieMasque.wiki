@@ -1,5 +1,10 @@
 This page contains the full release history for OPie Masque from initial release to present.
 
+# Version 10.2.6.1
+
+* Updated TOC for Classic Era 1.15.2
+* Added TOC for Cataclysm Classic 4.4.0
+
 # Version 10.2.6.0
 
 * Updated TOC for Retail 10.2.6
