@@ -1,5 +1,16 @@
 This page contains the full release history for OPie Masque from initial release to present.
 
+***Note:** OPie is not currently updated for 11.0.0 and seems to be broken for
+many actions. Skinning still works fine, so I'm bumping the version to mark
+OPie Masque as compatible only with the new game version. If the OPie update
+requires any fixes in OPie Masque, I'll get a release out within a day or so
+of the OPie update.*
+
+# Version 11.0.0.0
+
+* Updated TOC for Retail 11.0.0
+* Updated TOC for Retail 11.0.2 (Beta)
+
 # Version 10.2.7.1
 
 * Updated TOC for Classic Era 1.15.3
