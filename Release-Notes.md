@@ -1,5 +1,10 @@
 This page contains the full release history for OPie Masque from initial release to present.
 
+# Version 11.1.5.0
+
+- Updated TOC for Retail 11.1.5 (PTR)
+- Updated TOC for Classic Era 1.15.7
+
 # Version 11.1.0.0
 
 - Updated TOC for Retail 11.1.0 (PTR)
