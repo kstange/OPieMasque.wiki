@@ -1,5 +1,9 @@
 This page contains the full release history for OPie Masque from initial release to present.
 
+# Version 12.1.0.1
+
+- Updated to OPie API version 4 which handles in-combat Cooldown information in Retail 12.1.0
+
 # Version 12.1.0.0
 
 - Updated TOC for Retail 12.1.0
