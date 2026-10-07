@@ -1,5 +1,9 @@
 This page contains the full release history for OPie Masque from initial release to present.
 
+# Version 12.1.5.1
+
+- Fixed an issue that prevented OPie rings from opening while in combat
+
 # Version 12.1.5.0
 
 - Updated to OPie API version 5 which improves secret handling in Retail and Forever
