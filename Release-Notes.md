@@ -1,5 +1,9 @@
 This page contains the full release history for OPie Masque from initial release to present.
 
+# Version 12.1.7.0
+
+- Updated TOC for Retail 12.1.7
+
 # Version 12.1.5.1
 
 - Fixed an issue that prevented OPie rings from opening while in combat
